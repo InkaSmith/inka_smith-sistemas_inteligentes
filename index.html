@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Inka Smith · Probar modelos de aprendizaje automático · UTP</title>
+<title>Inka Smith · Proyecto Final · Sistemas Inteligentes UTP</title>
 <style>
   :root {
     --bg-dark: #050a08;
@@ -66,7 +66,7 @@
   .nav-links {
     display: flex;
     align-items: center;
-    gap: 22px;
+    gap: 20px;
   }
 
   .nav-links a {
@@ -114,11 +114,11 @@
   }
   .btn-nav:hover { background: var(--jade-hover); transform: translateY(-1px); }
 
-  /* Sección Hero (estilo Jade Cobra) */
+  /* Sección Hero */
   header.hero {
-    max-width: 920px;
+    max-width: 960px;
     margin: 0 auto;
-    padding: 72px 20px 44px;
+    padding: 64px 20px 40px;
     text-align: center;
   }
 
@@ -133,25 +133,24 @@
     color: var(--jade);
     font-size: 0.82rem;
     font-weight: 500;
-    margin-bottom: 22px;
+    margin-bottom: 20px;
   }
 
   header.hero h1 {
-    font-size: clamp(2.1rem, 5vw, 3.6rem);
+    font-size: clamp(2rem, 4.6vw, 3.35rem);
     font-weight: 700;
     letter-spacing: -0.03em;
-    line-height: 1.12;
-    margin-bottom: 18px;
+    line-height: 1.14;
+    margin-bottom: 16px;
   }
 
   header.hero h1 span {
-    display: block;
     color: var(--jade);
   }
 
   header.hero p.sub {
-    max-width: 650px;
-    margin: 0 auto 28px;
+    max-width: 680px;
+    margin: 0 auto 26px;
     color: var(--text-muted);
     font-size: 1.02rem;
   }
@@ -165,8 +164,8 @@
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
-    gap: 14px;
-    margin-bottom: 44px;
+    gap: 12px;
+    margin-bottom: 40px;
   }
 
   .btn-primario {
@@ -215,8 +214,8 @@
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
-    gap: 44px;
-    padding-top: 8px;
+    gap: 40px;
+    padding-top: 6px;
   }
 
   .metrica-item .num {
@@ -224,7 +223,7 @@
     align-items: center;
     justify-content: center;
     gap: 7px;
-    font-size: 1.35rem;
+    font-size: 1.3rem;
     font-weight: 700;
     color: var(--jade);
   }
@@ -237,17 +236,17 @@
 
   /* Área interactiva de modelos */
   .contenedor {
-    max-width: 900px;
+    max-width: 960px;
     width: 100%;
     margin: 10px auto 50px;
     padding: 0 20px;
     flex: 1;
   }
 
-  /* Pestañas con fotos reales */
+  /* Pestañas (3 columnas) */
   .pestanas {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(3, 1fr);
     gap: 14px;
     margin-bottom: 20px;
   }
@@ -256,13 +255,13 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 12px;
-    padding: 14px 18px;
+    gap: 11px;
+    padding: 14px 14px;
     border: 1px solid var(--border-subtle);
     background: rgba(12, 22, 18, 0.72);
     color: var(--text-muted);
     border-radius: 14px;
-    font-size: 0.98rem;
+    font-size: 0.94rem;
     font-weight: 600;
     cursor: pointer;
     transition: all 0.22s ease;
@@ -280,7 +279,7 @@
     box-shadow: 0 0 24px rgba(94, 226, 176, 0.12);
   }
 
-  /* Fotos reales en miniatura (íconos fotográficos) */
+  /* Fotos reales en miniatura */
   .grupo-fotos {
     display: inline-flex;
     align-items: center;
@@ -296,21 +295,9 @@
     flex-shrink: 0;
   }
 
-  .foto-icono.solapada {
-    margin-left: -10px;
-  }
-
-  .foto-icono.grande {
-    width: 52px;
-    height: 52px;
-    border-radius: 12px;
-  }
-
-  .foto-icono.pequena {
-    width: 24px;
-    height: 24px;
-    border-width: 1.5px;
-  }
+  .foto-icono.solapada { margin-left: -10px; }
+  .foto-icono.grande { width: 52px; height: 52px; border-radius: 12px; }
+  .foto-icono.pequena { width: 24px; height: 24px; border-width: 1.5px; }
 
   /* Tarjeta principal */
   .tarjeta {
@@ -428,7 +415,7 @@
     box-shadow: 0 10px 26px rgba(0, 0, 0, 0.5);
   }
 
-  /* Formulario 2 columnas */
+  /* Formularios */
   .grid-form {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
@@ -436,9 +423,16 @@
     margin-bottom: 22px;
   }
 
+  .lista-preguntas {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 22px;
+  }
+
   label {
     display: block;
-    font-size: 0.85rem;
+    font-size: 0.87rem;
     font-weight: 600;
     color: #cfe0d8;
   }
@@ -462,6 +456,33 @@
   }
 
   .btn-completo { width: 100%; padding: 14px; font-size: 1rem; }
+
+  /* Contexto del perfil en pestaña Cómo Aprendo */
+  .contexto-perfil {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+    padding: 12px 14px;
+    border-radius: 12px;
+    background: rgba(94, 226, 176, 0.06);
+    border: 1px solid var(--jade-border);
+    font-size: 0.86rem;
+    color: var(--text-muted);
+  }
+
+  .contexto-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: rgba(5, 10, 8, 0.7);
+    border: 1px solid var(--border-subtle);
+    color: var(--text-white);
+  }
+
+  .contexto-chip strong { color: var(--jade); }
 
   /* Caja de resultados */
   .caja-resultado {
@@ -488,6 +509,64 @@
   .sub-res {
     font-size: 0.88rem;
     color: var(--text-muted);
+  }
+
+  .badge-estilo {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 12px;
+    border-radius: 999px;
+    background: var(--jade-soft);
+    border: 1px solid var(--jade-border);
+    color: var(--jade);
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+
+  .texto-gemini {
+    margin-top: 12px;
+    font-size: 0.96rem;
+    line-height: 1.7;
+    color: #e4f1eb;
+    white-space: pre-line;
+  }
+
+  .texto-gemini strong {
+    color: var(--jade);
+  }
+
+  /* Desplegable del prompt del SBC */
+  details#detalle-prompt {
+    margin-top: 16px;
+    padding: 14px 16px;
+    border-radius: 12px;
+    background: rgba(8, 16, 13, 0.85);
+    border: 1px solid var(--border-subtle);
+  }
+
+  details#detalle-prompt summary {
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: var(--jade);
+    user-select: none;
+  }
+
+  pre#texto-prompt {
+    margin-top: 12px;
+    padding: 14px;
+    border-radius: 8px;
+    background: #040806;
+    border: 1px solid var(--border-subtle);
+    color: #b7ccc2;
+    font-family: "JetBrains Mono", "Cascadia Code", Consolas, monospace;
+    font-size: 0.84rem;
+    line-height: 1.55;
+    white-space: pre-wrap;
+    word-break: break-word;
   }
 
   .error-box {
@@ -537,6 +616,10 @@
     color: #d7ece3;
   }
 
+  #boton-continuar {
+    margin-top: 16px;
+  }
+
   .oculto { display: none !important; }
 
   footer {
@@ -549,7 +632,7 @@
   }
   footer strong { color: var(--jade); }
 
-  @media (max-width: 720px) {
+  @media (max-width: 780px) {
     nav.topbar { padding: 12px 16px; }
     .nav-links a { display: none; }
     .pestanas { grid-template-columns: 1fr; }
@@ -568,6 +651,7 @@
     <a href="#inicio">Inicio</a>
     <a href="#modelos" onclick="mostrarPanel('perros')">Perros y Gatos</a>
     <a href="#modelos" onclick="mostrarPanel('estudiante')">Adaptabilidad</a>
+    <a href="#modelos" onclick="mostrarPanel('aprendizaje')">Cómo Aprendo</a>
     <div class="estado-pill">
       <span id="punto-estado" class="punto"></span>
       <span id="texto-estado">Conectando...</span>
@@ -580,11 +664,11 @@
 <header id="inicio" class="hero">
   <div class="pill-superior">
     <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg>
-    Sistemas Inteligentes Aplicados a la Educación · UTP
+    Sistemas Inteligentes Aplicados a la Educación · Proyecto Final · UTP
   </div>
 
   <h1>
-    Probar Modelos de Aprendizaje Automático 
+    Modelos de ML, <span>SBC y Google Gemini</span>
   </h1>
 
   <p class="sub">
@@ -592,12 +676,12 @@
   </p>
 
   <div class="hero-botones">
-    <button class="btn-primario" onclick="irAModelo('perros')">
-      Clasificador Visual
+    <button class="btn-primario" onclick="irAModelo('estudiante')">
+      Iniciar Evaluación Educativa
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
     </button>
-    <button class="btn-contorno" onclick="irAModelo('estudiante')">
-      Evaluar Adaptabilidad
+    <button class="btn-contorno" onclick="irAModelo('aprendizaje')">
+      ¿Cómo aprendo? (SBC + Gemini)
     </button>
   </div>
 
@@ -605,16 +689,16 @@
     <div class="metrica-item">
       <div class="num">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
-        2 Modelos IA
+        2 Modelos ML
       </div>
       <div class="desc">CNN &amp; Árbol de Decisión</div>
     </div>
     <div class="metrica-item">
       <div class="num">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
-        100×100 px
+        SBC + Gemini
       </div>
-      <div class="desc">Procesamiento TensorFlow</div>
+      <div class="desc">Reglas &amp; Tutoría Personalizada</div>
     </div>
     <div class="metrica-item">
       <div class="num">
@@ -629,7 +713,7 @@
 <!-- ÁREA DE MODELOS -->
 <main id="modelos" class="contenedor">
 
-  <!-- PESTAÑAS CON IMÁGENES REALES -->
+  <!-- PESTAÑAS -->
   <div class="pestanas">
     <button id="boton-perros" class="activa" onclick="mostrarPanel('perros')">
       <span class="grupo-fotos">
@@ -640,8 +724,13 @@
     </button>
 
     <button id="boton-estudiante" onclick="mostrarPanel('estudiante')">
-      <img class="foto-icono" src="TOGA.png" alt="Toga y birrete">
+      <img class="foto-icono" src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=160&q=80" alt="Estudiante">
       <span>Adaptabilidad Estudiantil</span>
+    </button>
+
+    <button id="boton-aprendizaje" onclick="mostrarPanel('aprendizaje')">
+      <img class="foto-icono" src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=160&q=80" alt="Aprendizaje">
+      <span>Cómo aprendo</span>
     </button>
   </div>
 
@@ -693,7 +782,7 @@
   <!-- PANEL 2: ADAPTABILIDAD ESTUDIANTIL -->
   <section id="panel-estudiante" class="tarjeta oculto">
     <div class="cabecera-tarjeta">
-      <img class="foto-icono grande" src="TOGA.png" alt="Graduación y toga">
+      <img class="foto-icono grande" src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=200&q=80" alt="Graduación y toga">
       <div>
         <h2>Predictor de Adaptabilidad Estudiantil</h2>
         <p>Completa las 13 características del estudiante para predecir su adaptabilidad en clases en línea mediante un Árbol de Decisión.</p>
@@ -709,7 +798,7 @@
       </label>
 
       <label>Rango de edad
-        <select id="Age">
+        <select id="Age" onchange="actualizarContextoPerfil()">
           <option value="1-5">1 a 5 años</option>
           <option value="6-10">6 a 10 años</option>
           <option value="11-15">11 a 15 años</option>
@@ -808,27 +897,104 @@
     </button>
 
     <div id="resultado-estudiante" class="caja-resultado oculto"></div>
+
+    <button id="boton-continuar" class="btn-contorno btn-completo oculto" onclick="irAModelo('aprendizaje')">
+      Continuar: ¿cómo aprendo mejor?
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+    </button>
+  </section>
+
+  <!-- PANEL 3: CÓMO APRENDO (SBC + GEMINI) -->
+  <section id="panel-aprendizaje" class="tarjeta oculto">
+    <div class="cabecera-tarjeta">
+      <img class="foto-icono grande" src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=200&q=80" alt="Cómo aprendo">
+      <div>
+        <h2>¿Cómo te gusta aprender?</h2>
+        <p>Responde estas 5 preguntas para que nuestro Sistema Basado en Conocimiento (SBC) y Google Gemini diseñen tu guía personalizada de estudio.</p>
+      </div>
+    </div>
+
+    <!-- Contexto conectado desde el Modelo de Adaptabilidad -->
+    <div class="contexto-perfil">
+      <span class="contexto-chip">Adaptabilidad: <strong id="ctx-nivel">Sin evaluar (opcional)</strong></span>
+      <span class="contexto-chip">Rango de edad: <strong id="ctx-edad">21 a 25 años</strong></span>
+    </div>
+
+    <div class="lista-preguntas">
+      <label>1. Cuando aprendo algo nuevo prefiero...
+        <select class="pregunta-estilo">
+          <option value="V">Ver un video, un diagrama o un esquema</option>
+          <option value="A">Escuchar una explicación o un podcast</option>
+        </select>
+      </label>
+
+      <label>2. Para recordar un tema...
+        <select class="pregunta-estilo">
+          <option value="V">Hago dibujos o resúmenes con colores</option>
+          <option value="A">Lo repito en voz alta o lo explico a alguien</option>
+        </select>
+      </label>
+
+      <label>3. En clase me concentro mejor cuando...
+        <select class="pregunta-estilo">
+          <option value="V">Hay diapositivas e imágenes</option>
+          <option value="A">El profesor explica hablando y hay conversación</option>
+        </select>
+      </label>
+
+      <label>4. Para aprender una herramienta tecnológica nueva...
+        <select class="pregunta-estilo">
+          <option value="V">Miro infografías o capturas de pantalla</option>
+          <option value="A">Escucho un tutorial</option>
+        </select>
+      </label>
+
+      <label>5. Cuando algo no lo entiendo...
+        <select class="pregunta-estilo">
+          <option value="V">Pido un dibujo o un ejemplo visual</option>
+          <option value="A">Pido que me lo expliquen hablando</option>
+        </select>
+      </label>
+    </div>
+
+    <button class="btn-primario btn-completo" onclick="pedirRecomendacion()">
+      Obtener recomendación con SBC + Gemini
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+    </button>
+
+    <div id="resultado-aprendizaje" class="caja-resultado oculto"></div>
+
+    <details id="detalle-prompt" class="oculto">
+      <summary>Ver el prompt que armó el Sistema Basado en Conocimiento (SBC)</summary>
+      <pre id="texto-prompt"></pre>
+    </details>
   </section>
 
 </main>
 
 <footer>
-  Parcial #2 · Universidad Tecnológica de Panamá (FISC) · Desarrollado por <strong>Inka Smith</strong>
+  Proyecto Final · Universidad Tecnológica de Panamá (FISC) · Desarrollado por <strong>Inka Smith</strong>
 </footer>
 
 <script>
 // =========================================================
 // ENLACE DEL SERVIDOR EN GOOGLE COLAB (ngrok)
-// Si reinicias Colab y ngrok te da otro enlace, reemplaza esta línea
-// (SIN barra "/" al final).
+// Reemplaza esta línea con el enlace nuevo que te dé ngrok
+// (SIN barra "/" al final). Nunca pongas la clave de Gemini aquí.
 // =========================================================
 const SERVIDOR = "https://bluff-lively-press.ngrok-free.dev";
 const ENCABEZADO_NGROK = { "ngrok-skip-browser-warning": "true" };
 
+// Variable global que guarda el nivel devuelto por el modelo de adaptabilidad
+let ultimoNivel = null;
+
 // Fotografías reales para los resultados
 const IMG_PERRO = "https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&w=160&q=80";
 const IMG_GATO  = "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=160&q=80";
-const IMG_TOGA = "TOGA.png";
+const IMG_TOGA  = "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=160&q=80";
+const IMG_STUDY = "https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=160&q=80";
+
+const NIVELES = { "High": "Alta", "Moderate": "Moderada", "Low": "Baja" };
 
 // Verificar conexión con el servidor Flask en Colab
 async function verificarServidor() {
@@ -849,6 +1015,16 @@ async function verificarServidor() {
 }
 verificarServidor();
 
+function actualizarContextoPerfil() {
+  const selectEdad = document.getElementById("Age");
+  const textoEdad = selectEdad.options[selectEdad.selectedIndex].text;
+  document.getElementById("ctx-edad").textContent = textoEdad;
+  document.getElementById("ctx-nivel").textContent = ultimoNivel
+    ? NIVELES[ultimoNivel]
+    : "Sin evaluar (opcional)";
+}
+actualizarContextoPerfil();
+
 function irAModelo(nombre) {
   mostrarPanel(nombre);
   document.getElementById("modelos").scrollIntoView({ behavior: "smooth" });
@@ -857,11 +1033,14 @@ function irAModelo(nombre) {
 function mostrarPanel(nombre) {
   document.getElementById("panel-perros").classList.add("oculto");
   document.getElementById("panel-estudiante").classList.add("oculto");
+  document.getElementById("panel-aprendizaje").classList.add("oculto");
   document.getElementById("boton-perros").classList.remove("activa");
   document.getElementById("boton-estudiante").classList.remove("activa");
+  document.getElementById("boton-aprendizaje").classList.remove("activa");
 
   document.getElementById("panel-" + nombre).classList.remove("oculto");
   document.getElementById("boton-" + nombre).classList.add("activa");
+  if (nombre === "aprendizaje") actualizarContextoPerfil();
   apagarCamara();
 }
 
@@ -905,7 +1084,12 @@ function apagarCamara() {
 
 function tomarFoto() {
   const video = document.getElementById("video");
-  if (!flujoCamara) return;
+  const caja = document.getElementById("resultado-perros");
+  if (!flujoCamara) {
+    caja.className = "caja-resultado error-box";
+    caja.textContent = "Primero pulsa «Activar cámara» para tomar una foto.";
+    return;
+  }
   const lienzo = document.createElement("canvas");
   lienzo.width = video.videoWidth;
   lienzo.height = video.videoHeight;
@@ -913,7 +1097,9 @@ function tomarFoto() {
   lienzo.toBlob(imagen => enviarImagen(imagen), "image/jpeg", 0.9);
 }
 
-// Modelo 1: Perros y Gatos
+// =========================================================
+// MODELO 1: PERROS Y GATOS (CNN)
+// =========================================================
 async function enviarImagen(imagen) {
   const caja = document.getElementById("resultado-perros");
   const vistaPrevia = document.getElementById("vista-previa");
@@ -933,6 +1119,7 @@ async function enviarImagen(imagen) {
       body: paquete,
       headers: ENCABEZADO_NGROK
     });
+    if (!respuesta.ok) throw new Error("HTTP " + respuesta.status);
     const datos = await respuesta.json();
 
     const esPerro = datos.etiqueta === "perro";
@@ -970,18 +1157,18 @@ async function enviarImagen(imagen) {
   }
 }
 
-// Modelo 2: Adaptabilidad Estudiantil
+// =========================================================
+// MODELO 2: ADAPTABILIDAD ESTUDIANTIL (Árbol de Decisión)
+// =========================================================
 const PREGUNTAS = [
   "Gender", "Age", "Education Level", "Institution Type",
   "IT Student", "Location", "Load-shedding", "Financial Condition",
   "Internet Type", "Network Type", "Class Duration", "Self Lms", "Device"
 ];
 
-const NIVELES = { "High": "Alta", "Moderate": "Moderada", "Low": "Baja" };
-
 const RECOMENDACIONES = {
   "High": "Excelente perfil para la educación virtual. Se recomienda potenciar su autonomía con proyectos colaborativos, retos prácticos y recursos multimedia interactivos.",
-  "Moderate": "Perfil con buena base tecnológica que requiere acompañamiento periódico. Se sugieren clases guiadas, materiales descargables y seguimiento continuo en el LMS.",
+  "Moderate": "Perfil con nivel de adaptabilidad intermedio que requiere acompañamiento periódico. Se sugieren clases guiadas, materiales descargables y seguimiento docente continuo.",
   "Low": "Perfil con alta necesidad de apoyo digital. Se recomienda flexibilidad asincrónica, guías ligeras de bajo consumo de datos y tutoría docente personalizada."
 };
 
@@ -1001,7 +1188,13 @@ async function evaluarEstudiante() {
       headers: { "Content-Type": "application/json", ...ENCABEZADO_NGROK },
       body: JSON.stringify(respuestas)
     });
+    if (!respuesta.ok) throw new Error("HTTP " + respuesta.status);
     const datos = await respuesta.json();
+
+    // Guardamos el nivel para enviarlo al SBC en la pestaña "Cómo aprendo"
+    ultimoNivel = datos.nivel;
+    actualizarContextoPerfil();
+    document.getElementById("boton-continuar").classList.remove("oculto");
 
     let barrasHTML = "";
     for (const p of datos.probabilidades) {
@@ -1033,6 +1226,78 @@ async function evaluarEstudiante() {
   } catch (error) {
     caja.className = "caja-resultado error-box";
     caja.textContent = "No se pudo conectar con el servidor. Verifica que Google Colab siga ejecutándose y que el enlace de ngrok esté actualizado.";
+  }
+}
+
+// =========================================================
+// MÓDULO 3: CÓMO APRENDO (SBC + API DE GOOGLE GEMINI)
+// =========================================================
+function formatearTextoSeguro(texto) {
+  const escapado = texto
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;");
+  return escapado.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
+}
+
+async function pedirRecomendacion() {
+  const caja = document.getElementById("resultado-aprendizaje");
+  const detallePrompt = document.getElementById("detalle-prompt");
+  const textoPrompt = document.getElementById("texto-prompt");
+
+  caja.className = "caja-resultado";
+  caja.innerHTML = "<p style='color:var(--jade);'>Aplicando reglas del SBC y consultando a Google Gemini...</p>";
+  detallePrompt.classList.add("oculto");
+
+  // 1. Leer las 5 respuestas (V o A)
+  const letras = [];
+  for (const pregunta of document.querySelectorAll(".pregunta-estilo")) {
+    letras.push(pregunta.value);
+  }
+
+  // 2. Leer el rango de edad del formulario de adaptabilidad
+  const edad = document.getElementById("Age").value;
+
+  try {
+    const respuesta = await fetch(SERVIDOR + "/api/recomendacion", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", ...ENCABEZADO_NGROK },
+      body: JSON.stringify({ respuestas: letras, nivel: ultimoNivel, edad: edad })
+    });
+
+    if (!respuesta.ok) {
+      throw new Error("HTTP " + respuesta.status);
+    }
+
+    const datos = await respuesta.json();
+    const estiloCap = datos.estilo.charAt(0).toUpperCase() + datos.estilo.slice(1);
+
+    caja.innerHTML = `
+      <div class="res-cabecera">
+        <img class="foto-icono grande" src="${IMG_STUDY}" alt="Estilo de aprendizaje">
+        <div>
+          <div class="titulo-res">Tu estilo: ${estiloCap}</div>
+          <div class="sub-res">Guía personalizada generada por SBC + Google Gemini</div>
+        </div>
+      </div>
+      <div class="badge-estilo">Estilo ${datos.estilo}</div>
+      <div class="texto-gemini">${formatearTextoSeguro(datos.recomendacion)}</div>
+    `;
+
+    textoPrompt.textContent = datos.prompt;
+    detallePrompt.classList.remove("oculto");
+
+  } catch (error) {
+    caja.className = "caja-resultado error-box";
+    if (error.message === "HTTP 404") {
+      caja.textContent = "El servidor no tiene la ruta /api/recomendacion. En Colab: Entorno de ejecución -> Reiniciar sesión y ejecuta todas las celdas en orden.";
+    } else if (error.message.startsWith("HTTP")) {
+      caja.textContent = "El servidor respondió con un error (" + error.message + "). Revisa la salida de la celda del servidor en Colab.";
+    } else if (error.name === "SyntaxError") {
+      caja.textContent = "El servidor no devolvió datos válidos. Revisa que el enlace de ngrok sea el actual.";
+    } else {
+      caja.textContent = "No se pudo conectar con el servidor. Verifica que Colab siga ejecutándose y que el enlace de ngrok sea el actual.";
+    }
   }
 }
 </script>
